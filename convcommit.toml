@@ -1,0 +1,19 @@
+# Conventional Commits config for convcommit, migrated from the blog's previous
+# commitlint config-conventional defaults: keep it lenient here (no subject-
+# length or imperative-mood checks) so existing commit messages still pass.
+allowed_types = [
+    "build",
+    "chore",
+    "ci",
+    "docs",
+    "feat",
+    "fix",
+    "perf",
+    "refactor",
+    "revert",
+    "style",
+    "test",
+]
+subject_capitalized = "ignore"
+subject_length = 0
+imperative = false
